@@ -1,0 +1,16 @@
+# Listado 4 · p01_benchmark_mac.ino · monitor serie a 115200 baud · REPS = 1000
+
+## Corrida 1: N = 1024
+240 MHz | float32: 25.23 ns/MAC, 6.05 ciclos/MAC | int8: 58.68 ns/MAC, 14.08 ciclos/MAC
+160 MHz | float32: 37.92 ns/MAC, 6.07 ciclos/MAC | int8: 88.20 ns/MAC, 14.11 ciclos/MAC
+80 MHz | float32: 76.32 ns/MAC, 6.11 ciclos/MAC | int8: 177.46 ns/MAC, 14.20 ciclos/MAC
+
+## Corrida 2: N = 256
+240 MHz | float32: 25.60 ns/MAC, 6.14 ciclos/MAC | int8: 59.03 ns/MAC, 14.17 ciclos/MAC
+160 MHz | float32: 38.45 ns/MAC, 6.15 ciclos/MAC | int8: 88.72 ns/MAC, 14.20 ciclos/MAC
+80 MHz | float32: 77.39 ns/MAC, 6.19 ciclos/MAC | int8: 178.52 ns/MAC, 14.28 ciclos/MAC
+
+## Corrida 3: N = 4096
+240 MHz | float32: 25.13 ns/MAC, 6.03 ciclos/MAC | int8: 58.59 ns/MAC, 14.06 ciclos/MAC
+160 MHz | float32: 37.77 ns/MAC, 6.04 ciclos/MAC | int8: 88.06 ns/MAC, 14.09 ciclos/MAC
+80 MHz | float32: 76.01 ns/MAC, 6.08 ciclos/MAC | int8: 177.17 ns/MAC, 14.17 ciclos/MAC

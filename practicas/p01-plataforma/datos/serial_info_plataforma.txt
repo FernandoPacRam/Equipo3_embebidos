@@ -1,0 +1,21 @@
+# Listado 1 · p01_info_plataforma.ino · monitor serie a 115200 baud
+# Placa: ESP32 Dev Module (ESP32-WROOM-32) · núcleo esp32 3.3.12
+
+ets Jul 29 2019 12:21:46
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+Chip : ESP32-D0WD-V3 v3.0, 2 nucleo(s)
+CPU : 240 MHz
+Flash : 4194304 bytes
+Heap : 377696 total, 331056 libre, bloque max. 110580
+PSRAM : 0 bytes
+Firmware : 274320 bytes (particion OTA siguiente: 1310720)
+Nucleo / IDF : 3.3.12 / v5.5.5
+MAC Wi-Fi (STA): E0:5A:1B:77:9E:48

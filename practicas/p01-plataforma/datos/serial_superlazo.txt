@@ -1,0 +1,24 @@
+# Listado 3 · p01_superlazo.ino · monitor serie a 115200 baud
+
+## (a) Listado 3 tal cual
+Tiempo: 69000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+Tiempo: 70000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+Tiempo: 71000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+Tiempo: 72000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+Tiempo: 73000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+Tiempo: 74000 ms | Iteraciones: 765931 | Heap libre: 331160 bytes
+
+## (b) con delay(1) al final de loop()
+Tiempo: 5000 ms | Iteraciones: 1000 | Heap libre: 331160 bytes
+Tiempo: 6000 ms | Iteraciones: 1000 | Heap libre: 331160 bytes
+Tiempo: 7000 ms | Iteraciones: 1000 | Heap libre: 331160 bytes
+Tiempo: 8000 ms | Iteraciones: 1000 | Heap libre: 331160 bytes
+Tiempo: 9000 ms | Iteraciones: 1000 | Heap libre: 331160 bytes
+
+## (c) con Serial.printf en cada iteración (extracto)
+Iteracion: 778
+Iteracion: 779
+Iteracion: 780
+Iteracion: 781
+Iteracion: 782
+Tiempo: 21009 ms | Iteraciones: 783 | Heap libre: 331160 bytes
